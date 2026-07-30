@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — HYPE GENERATOR</title>
+<meta name="description" content="Privacy Policy for the HYPE GENERATOR Discord bot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="dot"></span> HYPE GENERATOR</div>
+  <nav class="topnav">
+    <a href="privacy.html" class="active">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="eyebrow">Legal · Data</div>
+  <h1 class="page-title">Privacy Policy</h1>
+  <div class="meta-row">
+    <span>Effective: July 30, 2026</span>
+    <span>Applies to: HYPE GENERATOR (Discord bot)</span>
+    <span>Contact: m44837064@gmail.com</span>
+  </div>
+  <p class="lede">This page explains, in plain terms, what data HYPE GENERATOR collects when it manages temporary voice channels in your Discord server, why it's needed, and how you can control it.</p>
+
+  <div class="layout">
+    <nav class="toc">
+      <div class="toc-label">On this page</div>
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#collect">What we collect</a></li>
+        <li><a href="#not-collect">What we don't collect</a></li>
+        <li><a href="#use">How we use it</a></li>
+        <li><a href="#storage">Storage & security</a></li>
+        <li><a href="#retention">Retention & deletion</a></li>
+        <li><a href="#sharing">Sharing with third parties</a></li>
+        <li><a href="#admin">Server admin access</a></li>
+        <li><a href="#rights">Your choices & rights</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <main>
+
+      <section class="card" id="overview">
+        <h2><span class="num">01</span> Overview</h2>
+        <p>HYPE GENERATOR is a "join to create" voice channel manager: when someone joins a designated channel, the bot creates a personal temporary voice channel for them and gives them controls (lock, trust, block, rename, user limit, kick, invite, and similar) through buttons and forms inside Discord.</p>
+        <p>To do that, the bot needs to remember a small set of technical identifiers and preferences. It does <strong>not</strong> read, log, or store the content of your messages.</p>
+      </section>
+
+      <section class="card" id="collect">
+        <h2><span class="num">02</span> What we collect</h2>
+        <p>The bot stores only what's needed to operate temporary channels, tied to Discord IDs rather than names or profiles:</p>
+        <table class="data-table">
+          <thead><tr><th>Data</th><th>Example</th><th>Why it's collected</th></tr></thead>
+          <tbody>
+            <tr><td>Discord user ID</td><td><code>123456789012345678</code></td><td>Identify the channel owner and members you trust, block, or kick</td></tr>
+            <tr><td>Discord server (guild) ID</td><td><code>987654321098765432</code></td><td>Know which server a temporary channel belongs to</td></tr>
+            <tr><td>Discord channel & message IDs</td><td><code>112233445566778899</code></td><td>Track the temporary voice channel and any invite message it posts</td></tr>
+            <tr><td>Channel name you choose</td><td>"gaming lounge"</td><td>Remembered so your next auto-created channel can reuse it</td></tr>
+            <tr><td>User limit you set</td><td><code>5</code></td><td>Remembered as your default for future channels</td></tr>
+            <tr><td>Trusted / blocked member lists</td><td>a list of user IDs</td><td>Enforce who can join your channel</td></tr>
+            <tr><td>Timestamps</td><td>last time an owner was seen in-channel</td><td>Powers the "claim ownership after 30 minutes absent" feature</td></tr>
+            <tr><td>Command usage counters</td><td>action + timestamp</td><td>Cooldowns, to prevent spam of certain actions</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card" id="not-collect">
+        <h2><span class="num">03</span> What we don't collect</h2>
+        <ul>
+          <li>Message content from your server's text channels</li>
+          <li>Voice audio or recordings from voice channels</li>
+          <li>Email addresses, phone numbers, or real names</li>
+          <li>IP addresses or device information</li>
+          <li>Payment information (the bot is not monetized)</li>
+        </ul>
+      </section>
+
+      <section class="card" id="use">
+        <h2><span class="num">04</span> How we use it</h2>
+        <p>Stored data is used strictly to run the features you interact with: creating and cleaning up temporary channels, applying your lock/trust/block/limit preferences, showing your trusted/blocked list back to you, and enabling the ownership-claim system after prolonged absence. Data is never used for advertising, profiling, or analytics unrelated to these features.</p>
+      </section>
+
+      <section class="card" id="storage">
+        <h2><span class="num">05</span> Storage & security</h2>
+        <p>Data is stored in a local database file on the hosting infrastructure that runs the bot. Access to that infrastructure is limited to the bot's operator. As with any online service, no method of storage is 100% secure, but reasonable steps are taken to protect the data described above from unauthorized access.</p>
+      </section>
+
+      <section class="card" id="retention">
+        <h2><span class="num">06</span> Retention & deletion</h2>
+        <p>Active-channel records exist only while your temporary channel exists and are removed automatically once it's deleted (typically when it becomes empty). Saved preferences (your default channel name and user limit) and trusted/blocked lists persist across sessions so they can be reused next time, until you ask for them to be removed or the bot is removed from your server.</p>
+        <p>You can request deletion of any data tied to your Discord user ID at any time — see <a href="#contact">Contact</a> below.</p>
+      </section>
+
+      <section class="card" id="sharing">
+        <h2><span class="num">07</span> Sharing with third parties</h2>
+        <p>We do not sell, rent, or share your data with advertisers or data brokers. Data may only be exposed to:</p>
+        <ul>
+          <li><strong>Discord, Inc.</strong> — as the platform the bot operates on, subject to <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord's own Privacy Policy</a>.</li>
+          <li><strong>The hosting provider</strong> running the bot's server process and database, solely as infrastructure.</li>
+          <li>Law enforcement or legal authorities, only if required by applicable law.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="admin">
+        <h2><span class="num">08</span> Server admin access</h2>
+        <div class="callout"><strong>Note:</strong> Server Administrators can use built-in bot commands to export or replace the bot's entire database file for backup or migration purposes. If you administrate a server using this bot, you are responsible for handling any exported data securely and in line with this policy.</div>
+      </section>
+
+      <section class="card" id="rights">
+        <h2><span class="num">09</span> Your choices & rights</h2>
+        <ul>
+          <li><strong>Access or delete your data</strong> by contacting us with your Discord user ID.</li>
+          <li><strong>Stop use immediately</strong> by no longer using the bot's commands, or by having a server admin remove the bot from your server — this deletes that server's associated records.</li>
+          <li><strong>Trusted/blocked lists</strong> can be edited or cleared any time via the bot's own panel commands.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="children">
+        <h2><span class="num">10</span> Children's privacy</h2>
+        <p>Discord requires users to be at least 13 years old (or the minimum age in your country). This bot does not knowingly collect data from anyone below that age, beyond the standard Discord user ID any bot receives when interacted with.</p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2><span class="num">11</span> Changes to this policy</h2>
+        <p>This policy may be updated as the bot's features change. The "Effective" date at the top of this page will reflect the latest revision. Continued use of the bot after changes take effect means you accept the updated policy.</p>
+      </section>
+
+      <section class="card" id="contact">
+        <h2><span class="num">12</span> Contact</h2>
+        <p>Questions, data requests, or deletion requests can be sent to: <a href="mailto:m44837064@gmail.com">m44837064@gmail.com</a></p>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 HYPE GENERATOR</span>
+  <span><a href="index.html">← Back to overview</a></span>
+</footer>
+
+</body>
+</html>
